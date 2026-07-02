@@ -1,0 +1,36 @@
+# ─── Build & Maven ────────────────────────────────────────────────
+target/
+*.class
+*.jar
+*.war
+
+# ─── IDE Files ────────────────────────────────────────────────────
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.code-workspace
+.vscode/
+
+# ─── Reports & Artifacts ──────────────────────────────────────────
+reports/screenshots/
+reports/videos/
+reports/traces/
+reports/logs/
+allure-report/
+allure-results/
+
+# ─── OS Files ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+
+# ─── Playwright ───────────────────────────────────────────────────
+playwright-report/
+test-results/
+
+# ─── Secrets / Environment ────────────────────────────────────────
+.env
+.env.local
+secrets.properties
